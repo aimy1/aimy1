@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/header.svg" width="100%" alt="Aimy — Systems & Desktop Craftsman" />
+  <img src="./assets/header.svg" width="100%" alt="Aisaniya — Systems & Desktop Craftsman" />
 </div>
 
 <br/>
@@ -14,7 +14,7 @@
 <table width="100%">
   <tr>
     <td width="34%" valign="top">
-      <b><a href="https://github.com/aimy1/Rune">⚡ Rune</a></b><br/>
+      <b><a href="https://github.com/aisaniya/Rune">⚡ Rune</a></b><br/>
       <sub>Terminal Launcher &amp; Desk</sub><br/>
       <code>Rust 2024</code> · <code>Ratatui</code> · <code>Sixel</code>
     </td>
@@ -24,7 +24,7 @@
   </tr>
   <tr>
     <td width="34%" valign="top">
-      <b><a href="https://github.com/aimy1/Mimo">🛡️ Mimo</a></b><br/>
+      <b><a href="https://github.com/Wmimo/Mimo">🛡️ Mimo</a></b><br/>
       <sub>TUN Proxy Controller</sub><br/>
       <code>Rust 2024</code> · <code>TUN Mode</code> · <code>&lt;10ms</code>
     </td>
@@ -34,7 +34,7 @@
   </tr>
   <tr>
     <td width="34%" valign="top">
-      <b><a href="https://github.com/aimy1/tune">🎵 tune</a></b><br/>
+      <b><a href="https://github.com/aisaniya/tune">🎵 tune</a></b><br/>
       <sub>Terminal Music Instrument</sub><br/>
       <code>Rust</code> · <code>MPRIS</code> · <code>Braille FFT</code>
     </td>
@@ -44,7 +44,7 @@
   </tr>
   <tr>
     <td width="34%" valign="top">
-      <b><a href="https://github.com/aimy1/Wmimo">🌐 Wmimo</a></b><br/>
+      <b><a href="https://github.com/Wmimo/Wmimo">🌐 Wmimo</a></b><br/>
       <sub>Desktop Proxy Client</sub><br/>
       <code>Flutter 3.x</code> · <code>Mihomo</code> · <code>Tray</code>
     </td>
@@ -54,7 +54,7 @@
   </tr>
   <tr>
     <td width="34%" valign="top">
-      <b><a href="https://github.com/aimy1/Marka">📝 Marka IDE</a></b><br/>
+      <b><a href="https://github.com/aisaniya/Marka">📝 Marka IDE</a></b><br/>
       <sub>Workspace Markdown Studio</sub><br/>
       <code>Flutter Desktop</code> · <code>Catppuccin</code>
     </td>
@@ -80,15 +80,15 @@
   <table border="0" style="border: none;">
     <tr>
       <td width="50%" align="center" style="border: none;">
-        <img src="https://github-stats-extended.vercel.app/api?username=aimy1&show_icons=true&locale=cn&theme=dark&hide_border=true&bg_color=081015&title_color=1BC2E1&icon_color=1BC2E1&text_color=E2E8F0" width="100%" alt="GitHub 战绩统计" />
+        <img src="https://github-stats-extended.vercel.app/api?username=aisaniya&show_icons=true&locale=cn&theme=dark&hide_border=true&bg_color=081015&title_color=1BC2E1&icon_color=1BC2E1&text_color=E2E8F0" width="100%" alt="GitHub 战绩统计" />
       </td>
       <td width="50%" align="center" style="border: none;">
-        <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=aimy1&layout=donut&locale=cn&theme=dark&hide_border=true&bg_color=081015&title_color=1BC2E1&text_color=E2E8F0" width="100%" alt="主力语言分布" />
+        <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=aisaniya&layout=donut&locale=cn&theme=dark&hide_border=true&bg_color=081015&title_color=1BC2E1&text_color=E2E8F0" width="100%" alt="主力语言分布" />
       </td>
     </tr>
   </table>
 
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aimy1&theme=dark&locale=zh_Hans&hide_border=true&background=081015&ring=1BC2E1&fire=1BC2E1&currStreakLabel=1BC2E1" width="100%" alt="连续打卡战绩" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aisaniya&theme=dark&locale=zh_Hans&hide_border=true&background=081015&ring=1BC2E1&fire=1BC2E1&currStreakLabel=1BC2E1" width="100%" alt="连续打卡战绩" />
 </div>
 
 ---
@@ -120,5 +120,5 @@
 <br/>
 
 <div align="center">
-  <sub>AIMY · ARCH LINUX &amp; HYPRLAND · CRAFTED WITH SUB-MILLISECOND PRECISION</sub>
+  <sub>AISANIYA · ARCH LINUX &amp; HYPRLAND · CRAFTED WITH SUB-MILLISECOND PRECISION</sub>
 </div>
